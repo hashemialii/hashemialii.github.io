@@ -175,6 +175,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--ft);overflow-x:hidde
 .p1-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 .who{display:flex;align-items:center;gap:12px}
 .who .av{width:44px;height:44px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font-family:var(--fd);font-weight:700;font-size:17px}
+.who .av{position:relative;overflow:hidden;flex:none} .who .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover} /* live GitHub avatar; initials show if it cannot load */
 .who b{display:block;font-family:var(--fd);font-weight:var(--dw);font-size:16px}
 .who small{color:var(--muted);font-size:12.5px}
 .p1-copy{align-self:start;margin-top:clamp(18px,4vh,48px);display:flex;flex-direction:column;gap:14px;max-width:min(520px,42vw)}
@@ -221,7 +222,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 <div class="layer op p1" id="opP1">
   <div class="p1-top">
-    <div class="who"><span class="av">AH</span><div><b>Ali Hashemi</b><small>Technical product lead, Python backend developer</small></div></div>
+    <div class="who"><span class="av">AH<img src="https://avatars.githubusercontent.com/u/108389550?s=176" width="44" height="44" alt="" onerror="this.remove()"></span><div><b>Ali Hashemi</b><small>Technical product lead, Python backend developer</small></div></div>
     <span class="avail"><i></i>Open to new projects</span>
   </div>
   <div class="p1-copy">
