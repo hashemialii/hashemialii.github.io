@@ -142,6 +142,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--ft);overflow-x:hidde
 .score{display:inline-flex;align-items:center;gap:12px;color:var(--muted);font-size:clamp(14px,1.2vw,17px)}
 .score svg{width:56px;height:56px}
 .score .ring-bg{stroke:var(--line)} .score .ring{stroke:var(--green)}
+.ba i{font-style:normal;font-weight:400;font-size:.68em;color:var(--muted)} .ba i+i{margin-left:.5em}
 .score b{color:var(--fg);font-weight:600} .score svg{flex:none}
 .score text{fill:var(--green);font-family:var(--fd);font-weight:700;font-size:13px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -231,7 +232,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <p>Scroll to watch an old website fall apart, then get rebuilt from the blueprint up.</p>
     <div class="acts"><button type="button" class="i5-btn op-go">Take it apart</button><button type="button" class="lnk op-go">See how I work ↓</button></div>
   </div>
-  <div class="p1-facts"><div><b>100+ companies</b><span>On the platform I lead</span></div><div><b>38 → 95</b><span>Mobile speed, rebuilt</span></div><div><b>Django, FastAPI, Next.js</b><span>What I rebuild with</span></div><div><b>Team of eight</b><span>That I lead today</span></div></div>
+  <div class="p1-facts"><div><b>100+ companies</b><span>On the platform I lead</span></div><div><b class="ba"><i>Before</i> 38 <i>After</i> 95</b><span>Mobile speed score of this sample site</span></div><div><b>Django, FastAPI, Next.js</b><span>What I rebuild with</span></div><div><b>Team of eight</b><span>That I lead today</span></div></div>
 </div>
 
 
@@ -241,7 +242,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   <div class="cap" id="c2"><h3>Start again, with a <span class="hl">blueprint.</span></h3><p class="mono">Data model, API, structure</p></div>
   <div class="cap" id="c3"><h3>Then the storm.</h3><div class="count"><strong id="users">0</strong><span><em>concurrent users</em>, and it stays up.</span></div><p class="mono">Load test</p></div>
   <div class="cap" id="c4"><h3>Layer by layer, from the <span class="hl">ground</span> <span class="hl">up.</span></h3><p class="mono">Five layers, one system</p></div>
-  <div class="cap top" id="c5"><h3>The last layer is the one you see.</h3><p class="mono">Mobile speed, from 38 to 95</p></div>
+  <div class="cap top" id="c5"><h3>The last layer is the one you see.</h3><p class="mono">Mobile speed score: 38 before, 95 after</p></div>
 </div>
 
 <div class="layer flash" id="flash" aria-hidden="true"></div>
@@ -258,7 +259,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <h2 class="disp"><span class="w">I</span> <span class="w">build</span> <span class="w">it</span> <span class="w">layer</span> <span class="w">by</span> <span class="w">layer,</span> <span class="w">and</span> <span class="w">keep</span> <span class="w">it</span> <span class="w">running.</span></h2>
       <p class="sub">Technical product lead and Python backend developer. I take products from requirements and data models through APIs, frontend, CI/CD and servers to monitoring and support after launch.</p>
       <div class="meta-row"><div class="live-pill"><span class="dot"></span>Live, and looked after.</div>
-        <div class="score"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-bg" cx="20" cy="20" r="17" fill="none" stroke-width="3"/><circle class="ring" id="scoreRing" cx="20" cy="20" r="17" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="101.5 106.8" transform="rotate(-90 20 20)"/><text id="scoreNum" x="20" y="25" text-anchor="middle">95</text></svg><span>Mobile speed <b>95</b>, up from 38</span></div></div>
+        <div class="score"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-bg" cx="20" cy="20" r="17" fill="none" stroke-width="3"/><circle class="ring" id="scoreRing" cx="20" cy="20" r="17" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="101.5 106.8" transform="rotate(-90 20 20)"/><text id="scoreNum" x="20" y="25" text-anchor="middle">95</text></svg><span>Speed score after the rebuild: <b>95</b><br>Before: 38</span></div></div>
       <div class="ctas">
         <a class="btn" href="https://github.com/hashemialii">See my work<span class="ic"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <button type="button" class="ghost" id="replay">Play it again</button>
